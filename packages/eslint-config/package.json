@@ -6,6 +6,7 @@
   "dependencies": {
     "@eslint/js": "10.0.1",
     "eslint-config-prettier": "10.1.8",
+    "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript-eslint": "8.68.0"
   },
   "peerDependencies": {

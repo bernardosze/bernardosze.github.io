@@ -1,1 +1,3 @@
-module.exports = require("@repo/eslint-config");
+import config from "@repo/eslint-config";
+
+export default config;
