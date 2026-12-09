@@ -15,4 +15,11 @@ body {
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+  & main {
+    > section {
+      > h2 {
+        @apply mb-5 text-lg font-bold;
+      }
+    }
+  }
 }

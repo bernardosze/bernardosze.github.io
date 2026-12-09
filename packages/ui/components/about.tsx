@@ -6,9 +6,9 @@ type Props = {
 
 export const About = (props: Props) => {
   return (
-    <section className="mt-5">
-      <h2 className="text-2xl font-bold">About Me</h2>
-      <p>{props.content}</p>
+    <section className="mb-15" aria-label="About Me">
+      <h2>About Me</h2>
+      <p className="">{props.content}</p>
     </section>
   );
 };
