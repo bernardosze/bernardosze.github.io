@@ -15,7 +15,7 @@ const experience: Position[] = [
   {
     startDate: "2023-03-06",
     endDate: "2026-08-10",
-    company: "Salesfloor (now part of Tulip)",
+    company: "Salesfloor",
     position: "Senior Full-Stack Developer",
     description: [
       "Architected fully accessible UI component libraries adopted across 4 products, ensuring WCAG-compliant interactions across devices and assistive technologies.",
