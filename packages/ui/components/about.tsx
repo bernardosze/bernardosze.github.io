@@ -1,14 +1,22 @@
 import React from "react";
 
 type Props = {
-  content: string;
+  content: string | string[];
 };
 
 export const About = (props: Props) => {
   return (
     <section className="mb-15" aria-label="About Me">
       <h2>About Me</h2>
-      <p className="text-slate-400">{props.content}</p>
+      {props.content instanceof Array ? (
+        props.content.map((paragraph, idx) => (
+          <p key={idx} className="pb-3 text-slate-400">
+            {paragraph}
+          </p>
+        ))
+      ) : (
+        <p className="text-slate-400">{props.content}</p>
+      )}
     </section>
   );
 };

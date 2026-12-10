@@ -7,10 +7,12 @@ import {
 } from "@repo/ui";
 
 // CONSTANTS
-const title: string = "Bernardo Bessa Sze";
-const description: string = "Welcome to my portfolio.";
-const about: string =
-  "Full-stack developer with 8+ years building AI-driven conversational tools, real-time communication features, and accessible web applications for healthcare, SaaS, and e-commerce platforms. Specialized in ReactJS, TypeScript, and NodeJS, with a track record of shipping production features used by over 20 customers across 3 continents and turning complex product requirements into maintainable, scalable systems.";
+const title = "Bernardo Bessa Sze";
+const description = "Welcome to my portfolio.";
+const about = [
+  "Hello there! I'm Bernardo",
+  "Full-stack developer with 8+ years building AI-driven conversational tools, real-time communication features, and accessible web applications for healthcare, SaaS, and e-commerce platforms. Specialized in ReactJS, TypeScript, and NodeJS, with a track record of shipping production features used by over 20 customers across 3 continents and turning complex product requirements into maintainable, scalable systems.",
+];
 const experience: Position[] = [
   {
     startDate: "2023-03-06",
